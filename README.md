@@ -1,0 +1,22 @@
+# Advent Of Code 2026
+
+My solutions for the [Advent of Code 2026](https://adventofcode.com/2026), using .NET 11 and C# 15.
+
+### A few rules and goals I set for myself:
+- All solutions are self-contained, meaning:
+    - Each solution has exactly one code file
+    - No external dependencies / NuGet packages
+    - No shared libraries or extensions
+- Use top-level statements only and reduce file length
+    - All code files are less than 100 lines
+    - All while still maintaining a decent level of readability
+- Find reasonably efficient algorithms
+    - Each solution should complete in less than one second
+    - The required memory should be less than 1 GB
+
+### A few things I learned / tried out with this project:
+- A [SHA-256 based Git repository](https://git-scm.com/docs/hash-function-transition) to check compatibility with my Git tools
+- [File-based apps](https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps) to skip using solution and project files entirely
+
+### Other years I solved the puzzles:
+- My solution for the [previous year](https://github.com/sebastianlay/AdventOfCode2025)
