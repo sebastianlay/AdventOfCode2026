@@ -17,6 +17,7 @@ My solutions for the [Advent of Code 2026](https://adventofcode.com/2026), using
 ### A few things I learned / tried out with this project:
 - A [SHA-256 based Git repository](https://git-scm.com/docs/hash-function-transition) to check compatibility with my Git tools
 - [File-based apps](https://learn.microsoft.com/en-us/dotnet/core/sdk/file-based-apps) to skip using solution and project files entirely
+- The new [union types](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/union) for more concise [type definitions](https://github.com/sebastianlay/AdventOfCode2026/blob/main/AdventOfCode2026/Day05/Day05Part01.cs#L47)
 
 ### Other years I solved the puzzles:
 - My solution for the [previous year](https://github.com/sebastianlay/AdventOfCode2025)
