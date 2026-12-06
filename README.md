@@ -8,7 +8,7 @@ My solutions for the [Advent of Code 2026](https://adventofcode.com/2026), using
     - No external dependencies / NuGet packages
     - No shared libraries or extensions
 - Use top-level statements only and reduce file length
-    - All code files are less than 100 lines
+    - All code files are less than 150 lines
     - All while still maintaining a decent level of readability
 - Find reasonably efficient algorithms
     - Each solution should complete in less than one second
